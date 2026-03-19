@@ -7,6 +7,8 @@ Changes:
      (see #3709)
  - obspy.clients:
    * SDS client: fix handling of empty files (see #3709)
+ - obspy.io.mseed
+   * Memory leak fixed in obspy-readbuffer.c
 
 1.5.0 (doi: 10.5281/zenodo.19005357)
 ====================================

@@ -2,6 +2,9 @@ maintenance_1.5.x
 =================
 
 Changes:
+ - obspy.core:
+   * inventory: fix a bug that Latitude, Longitude and Distance did not accept
+     'measurement_units' when being initialized (see #3623)
  - obspy.io.mseed:
    * fix the type of exception raised when trying to read an empty file
      (see #3709)
